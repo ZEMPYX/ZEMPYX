@@ -1,6 +1,6 @@
 # Hi, I'm Sohaib 👋
 
-I have a degree in IT and work in clinical research as a project manager, keeping trials on track for enrollment and patient visits. Outside of that, I run a streamer clipping page, [@zempyxclips](https://www.tiktok.com/@zempyxclips), and I build tools for the work I do there.
+I have a degree in IT and work in clinical research as a project manager, keeping trials on track for enrollment and patient visits. Outside of that, I run a streamer clipping page, [@Zempyx](https://x.com/Zempyx)), and I build tools for the work I do there.
 
 ### Projects
 
@@ -12,4 +12,4 @@ I have a degree in IT and work in clinical research as a project manager, keepin
 
 ### Find me
 
-TikTok, Instagram and X: **@zempyxclips**
+X: **@Zempyx**

@@ -1,4 +1,4 @@
-# Hi, I'm Ahteshaam 👋
+# Hi, I'm Sohaib 👋
 
 I have a degree in IT and work in clinical research as a project manager, keeping trials on track for enrollment and patient visits. Outside of that, I run a streamer clipping page, [@zempyxclips](https://www.tiktok.com/@zempyxclips), and I build tools for the work I do there.
 
